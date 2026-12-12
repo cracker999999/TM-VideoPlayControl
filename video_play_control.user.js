@@ -390,7 +390,7 @@
         if (audioState.audioCtx) {
             audioState.audioCtx.close().catch(() => {});
         }
-        document.removeEventListener('keydown', handleKeyDown);
+        document.removeEventListener('keydown', handleKeyDown, is91Porn());
     }
 
     // 初始化
@@ -399,7 +399,7 @@
         if (isInitialized) return;
 
         setTimeout(() => {
-            document.addEventListener('keydown', handleKeyDown);
+            document.addEventListener('keydown', handleKeyDown, is91Porn());
             isInitialized = true;
             console.log('播放速度控制脚本已加载');
         }, 2000); // 2 seconds delay
